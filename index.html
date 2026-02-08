@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuyệt Tác Áo Dài Việt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">ÁO DÀI <span>VIỆT</span></div>
+    <ul class="menu">
+        <li><a onclick="showPage('home')">Trang chủ</a></li>
+        <li><a onclick="showPage('history')">Lịch sử</a></li>
+        <li><a onclick="showPage('gallery')">Bộ sưu tập</a></li>
+        <li><a onclick="showPage('meaning')">Tâm hồn Việt</a></li>
+        <li id="authSection"><a onclick="openLogin()" class="btn-nav">Đăng nhập</a></li>
+    </ul>
+</nav>
+
+<div id="page-home" class="page active">
+    <header class="hero-split">
+        <div class="hero-info">
+            <h1 class="reveal">DI SẢN <br><span>NGÀN NĂM</span></h1>
+            <p>Không chỉ là trang phục, Áo dài là <span class="highlight">nhịp đập của lịch sử</span>, là <span class="highlight">bản tuyên ngôn</span> về vẻ đẹp kiêu hãnh của người phụ nữ Việt Nam qua mọi thời đại.</p>
+            <button class="btn-gold" onclick="showPage('history')">CHẠM VÀO DI SẢN</button>
+        </div>
+        <div class="hero-img">
+            <img src="https://product.hstatic.net/1000354082/product/5_72bd9b60bb8348a899b00b3cd31ded8d_master.png" alt="Di sản ngàn năm">
+        </div>
+    </header>
+</div>
+
+<div id="page-history" class="page">
+    <section class="container">
+        <h2 class="section-title">Dòng Chảy Lịch Sử</h2>
+        <div class="history-grid">
+            <div class="history-text">
+                <div class="accent-box">
+                    <p>Mỗi nếp gấp của tà áo dài đều chứa đựng một <span class="highlight">"vân tay của thời gian"</span>. Nó không sinh ra đã hoàn hảo, mà là kết quả của sự chắt lọc tinh hoa qua hàng thế kỷ.</p>
+                </div>
+                <p>Từ chiếc áo <span class="highlight">Giao Lĩnh</span> đầy uy nghiêm thời phong kiến, đến sự lam lũ, tần tảo của chiếc áo <span class="highlight">Tứ Thân</span> nơi làng quê Bắc Bộ. Bước ngoặt lớn nhất đến từ thập niên 1930, khi họa sĩ Lemur đã thực hiện một cuộc "cách mạng" – đưa hơi thở phương Tây vào dáng áo truyền thống, tạo nên một biểu tượng <span class="highlight">gợi cảm nhưng vẫn đầy chuẩn mực</span>.</p>
+                <p>Áo dài đã đi qua khói lửa chiến tranh, kiên cường cùng dân tộc giành độc lập, để rồi hôm nay, nó tự hào bay cao trên những sàn diễn quốc tế, là biểu tượng của một Việt Nam <span class="highlight">"hòa nhập nhưng không hòa tan"</span>.</p>
+            </div>
+            <div class="history-gallery">
+                <img src="https://media.vov.vn/sites/default/files/styles/fullwidth/public/2021-03/154446549_141695504470307_6961152060855260172_n.jpg" alt="Sự phát triển của Áo Dài">
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="page-gallery" class="page">
+    <section class="container">
+        <h2 class="section-title">Bộ Sưu Tập Tuyệt Tác</h2>
+        <div class="grid-layout">
+            <div class="card">
+                <div class="img-wrap"><img src="https://cdn.giaoducthoidai.vn/images/2f66ecb0e9b2899005c3cf04a3efc6c70a108f960402bfa7ed9295093a4c1b8fe5553695fcb543e806cb7c7c2536535f/ao-dai-1.jpg" alt="Truyền thống"></div>
+                <h3>Ký Ức Truyền Thống</h3>
+                <p>Sự kết hợp hoàn hảo giữa lụa tơ tằm và những đường may thủ công tinh xảo, tôn vinh vẻ đẹp <span class="highlight">đoan trang, nền nã</span> của người con gái Việt xưa. Mỗi tà áo là một câu chuyện về <span class="highlight">chuẩn mực đạo đức</span> và nếp sống gia phong.</p>
+            </div>
+            <div class="card">
+                <div class="img-wrap"><img src="https://thaituan.com/wp-content/uploads/2020/08/may-ao-dai-hoc-sinh-683x1024.jpg" alt="Nữ sinh"></div>
+                <h3>Sắc Trắng Thanh Xuân</h3>
+                <p>Màu trắng không đơn thuần là màu sắc, nó là <span class="highlight">biểu tượng của sự tinh khôi</span>, gắn liền với những mùa hoa phượng vĩ và những <span class="highlight">ước mơ vụng dại</span> tuổi học trò đầy mộng mơ.</p>
+            </div>
+            <div class="card">
+                <div class="img-wrap"><img src="https://bizweb.dktcdn.net/100/236/196/products/9e641182-4777-4077-b4d8-b945651842f1.jpg?v=1702538690377" alt="Cách tân"></div>
+                <h3>Hơi Thở Cách Tân</h3>
+                <p>Phá vỡ những quy tắc cũ để đón đầu xu hướng thời đại. Áo dài cách tân là sự khẳng định: <span class="highlight">Truyền thống vẫn luôn sống động</span>, mang lại vẻ đẹp <span class="highlight">phóng khoáng và đầy nội lực</span>.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="page-meaning" class="page">
+    <section class="container">
+        <h2 class="section-title">Giá Trị Tâm Hồn</h2>
+        <div class="meaning-wrapper">
+            <div class="meaning-card">
+                <h3>Vũ Điệu Của Lụa Và Bản Sắc</h3>
+                <p>Trong tâm khảm của mỗi người con đất Việt, Áo dài không chỉ là vải vóc, nó là một <span class="highlight">"ngôn ngữ không lời"</span>. Nó phô diễn cái "duyên" ngầm, sự tinh tế trong lối sống và lòng tự tôn dân tộc rực cháy.</p>
+                
+                <div class="gold-quote">
+                    "Mặc áo dài là khoác lên mình cả một bề dày lễ giáo, là nhịp cầu kết nối giữa quá khứ vinh quang và tương lai rạng rỡ."
+                </div>
+
+                <p>Áo dài che đi những khiếm khuyết nhưng lại tôn vinh những đường cong mềm mại nhất, giống như tính cách người Việt: <span class="highlight">Mềm mỏng, linh hoạt nhưng vô cùng quật cường</span>. Khi tà áo dài xuất hiện ở bất cứ nơi đâu trên thế giới, đó là lúc niềm tự hào Việt Nam được khẳng định mạnh mẽ nhất.</p>
+                <p>Nó không chỉ là quốc phục, nó là <span class="highlight">linh hồn</span>, là hơi thở, là mảnh ghép không thể thiếu trong bức tranh văn hóa đa sắc màu của nhân loại.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="loginModal" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeLogin()">&times;</span>
+        <h3>CHÀO MỪNG BẠN</h3>
+        <div class="input-group">
+            <input type="text" id="username" placeholder="Tên đăng nhập">
+            <input type="password" placeholder="Mật khẩu">
+        </div>
+        <button class="btn-submit" onclick="doLogin()">ĐĂNG NHẬP</button>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>Có gì nhớ à lố : <strong>Khang - Triết - G.Huy (12A4)</strong></p>
+</footer>
+
+<script>
+    function showPage(pageId) {
+        document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+        document.getElementById('page-' + pageId).classList.add('active');
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+    function openLogin() { document.getElementById('loginModal').style.display = 'flex'; }
+    function closeLogin() { document.getElementById('loginModal').style.display = 'none'; }
+    function doLogin() {
+        const user = document.getElementById('username').value;
+        if (user) {
+            document.getElementById('authSection').innerHTML = `<span class="user-greet">Chào, <b>${user}</b></span>`;
+            closeLogin();
+        }
+    }
+</script>
+</body>
+</html>

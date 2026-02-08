@@ -1,0 +1,117 @@
+:root {
+    --ruby-red: #9e1b32;
+    --gold: #d4af37;
+    --white: #ffffff;
+    --dark-text: #2d3436;
+    --light-grey: #f4f4f4;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--dark-text);
+    background: var(--white);
+    line-height: 2; /* Tăng khoảng cách dòng để dễ đọc hơn */
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 8%; position: fixed; top: 0; width: 84%;
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05); z-index: 1000;
+}
+.logo { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: bold; color: var(--ruby-red); }
+.logo span { color: var(--gold); }
+.menu { list-style: none; display: flex; gap: 30px; align-items: center; }
+.menu a { text-decoration: none; color: var(--dark-text); font-weight: 500; cursor: pointer; transition: 0.3s; }
+.menu a:hover { color: var(--ruby-red); }
+.btn-nav { background: var(--ruby-red); color: white !important; padding: 8px 20px; border-radius: 4px; }
+
+/* HIGHLIGHTS TRONG VĂN BẢN */
+b, strong { color: var(--ruby-red); font-weight: 700; }
+
+/* HERO */
+.hero-split { display: flex; height: 100vh; align-items: center; background: #fff; }
+.hero-info { flex: 1; padding: 0 8%; }
+.hero-info h1 { font-family: 'Playfair Display', serif; font-size: 4rem; line-height: 1.1; margin: 0; color: #1a1a1a; }
+.hero-info span { color: var(--ruby-red); }
+.hero-img { flex: 1.2; height: 100%; overflow: hidden; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.9); transition: 1s; }
+.hero-img:hover img { transform: scale(1.05); }
+
+/* PAGES */
+.page { display: none; min-height: 100vh; padding-top: 100px; animation: fadeIn 0.8s ease; }
+.page.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 3rem; text-align: center; color: var(--ruby-red); margin-bottom: 60px; }
+
+/* HISTORY GRID */
+.history-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.accent-box { 
+    background: var(--light-grey); 
+    padding: 30px; 
+    border-left: 6px solid var(--ruby-red); 
+    font-size: 1.2rem; 
+    font-style: italic; 
+    margin-bottom: 30px;
+}
+
+/* GALLERY CARDS */
+.grid-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+.card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: 0.4s; }
+.card:hover { transform: translateY(-15px); }
+.img-wrap { height: 480px; overflow: hidden; border-radius: 8px; margin-bottom: 20px; }
+.img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+
+/* MEANING */
+.meaning-wrapper { background: var(--light-grey); padding: 80px; border-radius: 20px; }
+.meaning-card { background: white; padding: 60px; border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,0.05); }
+.gold-quote { 
+    font-family: 'Playfair Display', serif; font-size: 1.6rem; font-style: italic;
+    color: var(--ruby-red); border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold);
+    padding: 40px 0; margin: 50px 0; text-align: center;
+}
+
+/* BUTTONS */
+.btn-gold { background: var(--ruby-red); color: white; border: none; padding: 18px 45px; font-weight: bold; cursor: pointer; transition: 0.3s; margin-top: 30px; }
+.btn-gold:hover { background: var(--gold); letter-spacing: 2px; }
+
+.footer { background: #1a1a1a; color: #999; text-align: center; padding: 40px; margin-top: 100px; }
+/* Màu cho phần Highlight bộ sưu tập */
+.hl-color {
+    color: var(--ruby-red); /* Bạn có thể đổi thành var(--gold) nếu thích màu vàng */
+    font-weight: 600;
+    border-bottom: 1px dashed var(--gold); /* Thêm gạch chân đứt đoạn cho nghệ thuật */
+    padding: 0 2px;
+}
+
+/* Hiệu ứng hover cho Card nội dung */
+.card p {
+    text-align: justify;
+    font-size: 0.95rem;
+    color: #555;
+    transition: 0.3s;
+}
+
+.card:hover p {
+    color: #000; /* Khi rê chuột vào, chữ sẽ đậm lên rõ nét hơn */
+}
+/* TẠO HIỆU ỨNG TÔ MÀU NỀN CHO CHỮ QUAN TRỌNG */
+.highlight {
+    background-color: #fce38a; /* Màu vàng dạ quang nhạt */
+    color: #9e1b32;           /* Màu chữ đỏ Ruby */
+    padding: 2px 6px;
+    font-weight: 600;
+    border-radius: 3px;
+    box-decoration-break: clone; /* Giúp highlight đẹp khi xuống dòng */
+    -webkit-box-decoration-break: clone;
+}
+
+/* Các đoạn văn p sẽ có màu chữ đồng nhất */
+p {
+    color: #444;
+    text-align: justify;
+}
